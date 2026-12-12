@@ -1,6 +1,6 @@
 <h1 align="center">Hi, I'm Sanjay 👋</h1>
 <p align="center">
-  <b>B.Tech Student @ Amrita University, Bangalore</b><br>
+  <b>B.Tech CSE Student @ Amrita University, Bangalore</b><br>
   Learning to code, one program at a time 🚀
 </p>
 
@@ -8,8 +8,9 @@
 
 ## 🧑‍💻 About Me
 
-- 🎓 1st-year B.Tech student at **Amrita Vishwa Vidyapeetham, Bangalore**
-- 🌱 Currently learning: **C** and **Python**
+- 🎓 1st-year B.Tech CSE student at **Amrita Vishwa Vidyapeetham, Bangalore**
+- ✅ Completed: **C Programming**
+- 🌱 Currently learning: **Java**
 - 🤝 Looking to collaborate on: **beginner-friendly projects and open source**
 - 🎯 Goal: **build strong fundamentals in programming and problem solving**
 - ⚡ Fun fact: **[something about you]**
@@ -17,6 +18,7 @@
 ## 🛠️ Tech Stack
 
 ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
@@ -25,8 +27,9 @@
 ## 📚 Learning Roadmap
 
 - [x] C basics: variables, loops, functions
-- [ ] C: arrays, pointers, structures
+- [x] C: arrays, pointers, structures
 - [x] Python basics
+- [ ] Java basics & Object-Oriented Programming (In Progress)
 - [ ] Data structures and algorithms
 - [ ] Web development (HTML, CSS, JavaScript)
 - [ ] Build and upload my first real project
@@ -35,8 +38,8 @@
 
 | Project | Description | Language |
 |---------|-------------|----------|
-| [Project One](https://github.com/sanjaymiriyala08-ui/calculator.py) | e.g. Simple calculator | python |
-| [Project Two](https://github.com/sanjaymiriyala08-ui/amstrongnumber.c) | e.g. amstrong number| C |
+| [Calculator](https://github.com/sanjaymiriyala08-ui/calculator.py) | Simple calculator | Python |
+| [Armstrong Number](https://github.com/sanjaymiriyala08-ui/amstrongnumber.c) | Armstrong number checker | C |
 
 ## 📊 GitHub Stats
 
